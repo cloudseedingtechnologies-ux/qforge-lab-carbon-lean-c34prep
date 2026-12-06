@@ -1,0 +1,4 @@
+60c28c02341ab294c3a199e174a620f9c416529747b0d93c8f394516fdee76c2  /home/anthony/projects/qforge-atlas/external/antigravity-lane/grokbuild-c34-audit/push_stage/carbon-lean-ff/lean/Carbon_DeadCosetCapClosure.lean
+6f23f723e15589a65a02d10a760ed30bbb93e11a2f7d8fa0fde983f5c8c1e747  /home/anthony/projects/qforge-atlas/external/antigravity-lane/grokbuild-c34-audit/push_stage/carbon-lean-ff/lean/Carbon_DisjointInfoSetBrouwerZimmermann.lean
+805c91811e7fc517f0cd0290e2c139b2dd0eecae0c7b29ecffab91cea1eabaaf  /home/anthony/projects/qforge-atlas/external/antigravity-lane/grokbuild-c34-audit/push_stage/carbon-lean-ff/lean/Carbon_FonollosaV3ReflectionAndLookahead.lean
+e4bfae93adaa48f57c0a83589a0c6db29ee90184831433a6552418361875ebae  /home/anthony/projects/qforge-atlas/external/antigravity-lane/grokbuild-c34-audit/push_stage/carbon-lean-ff/lean/Carbon_OrderedMITMSplitBijection.lean

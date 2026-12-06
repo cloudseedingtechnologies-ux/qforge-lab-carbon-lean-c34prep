@@ -1,0 +1,170 @@
+{
+  "selftest": {
+    "clean_tier1": "PASS",
+    "block_skipKernelTC": "BLOCKED",
+    "block_linter_false": "BLOCKED",
+    "block_native_decide": "BLOCKED",
+    "block_ofReduceBool": "BLOCKED",
+    "block_local_notation": "BLOCKED",
+    "block_sorry_token": "BLOCKED",
+    "block_tier1_custom_axiom": "BLOCKED",
+    "block_untagged_conditional_axiom": "BLOCKED",
+    "block_missing_mutant": "BLOCKED",
+    "conditional_megatheorem_pass": "PASS"
+  },
+  "count": 19,
+  "files": [
+    {
+      "file": "Carbon_AbelianBBDimension.lean",
+      "sha256": "126fe75dcd135ef9",
+      "mutants": [
+        "mutant_M2_missing_two_is_false"
+      ],
+      "yaml": "Carbon_AbelianBBDimension.formalization.yaml"
+    },
+    {
+      "file": "Carbon_BBParityAndPigeonhole.lean",
+      "sha256": "41466d4c8ff847c2",
+      "mutants": [
+        "mutant_M11_card_eq_m_fails"
+      ],
+      "yaml": "Carbon_BBParityAndPigeonhole.formalization.yaml"
+    },
+    {
+      "file": "Carbon_CSSScheduleCommutation.lean",
+      "sha256": "ed79752e65c39685",
+      "mutants": [
+        "mutant_M8_unsplit_schedule_leaks"
+      ],
+      "yaml": "Carbon_CSSScheduleCommutation.formalization.yaml"
+    },
+    {
+      "file": "Carbon_ClosedClusterZeroLeak.lean",
+      "sha256": "9516df1985c93bf8",
+      "mutants": [
+        "mutant_M10_non_interior_var_leaks"
+      ],
+      "yaml": "Carbon_ClosedClusterZeroLeak.formalization.yaml"
+    },
+    {
+      "file": "Carbon_DeadCosetCapClosure.lean",
+      "sha256": "60c28c02341ab294",
+      "mutants": [
+        "mutant_M19_drop_dead_hypothesis_fails"
+      ],
+      "yaml": "Carbon_DeadCosetCapClosure.formalization.yaml"
+    },
+    {
+      "file": "Carbon_DisjointInfoSetBrouwerZimmermann.lean",
+      "sha256": "6f23f723e15589a6",
+      "mutants": [
+        "mutant_M17_drop_disjoint_fails"
+      ],
+      "yaml": "Carbon_DisjointInfoSetBrouwerZimmermann.formalization.yaml"
+    },
+    {
+      "file": "Carbon_FonollosaM3Omega4Soundness.lean",
+      "sha256": "3eedede98d8ac8f4",
+      "mutants": [
+        "mutant_M15_drop_prime_q_fails"
+      ],
+      "yaml": "Carbon_FonollosaM3Omega4Soundness.formalization.yaml"
+    },
+    {
+      "file": "Carbon_FonollosaV3ReflectionAndLookahead.lean",
+      "sha256": "805c91811e7fc517",
+      "mutants": [
+        "mutant_M16_card_lt_three_fails"
+      ],
+      "yaml": "Carbon_FonollosaV3ReflectionAndLookahead.formalization.yaml"
+    },
+    {
+      "file": "Carbon_FrobeniusCeilingBB.lean",
+      "sha256": "2e90d3827375961a",
+      "mutants": [
+        "mutant_M4_tightened_weight_bound_is_false"
+      ],
+      "yaml": "Carbon_FrobeniusCeilingBB.formalization.yaml"
+    },
+    {
+      "file": "Carbon_LatticeCosetCollapse.lean",
+      "sha256": "4eb356edeac5968f",
+      "mutants": [
+        "mutant_M3_relaxed_le_is_false"
+      ],
+      "yaml": "Carbon_LatticeCosetCollapse.formalization.yaml"
+    },
+    {
+      "file": "Carbon_NonAbelian2BGAGirth6Conjugacy.lean",
+      "sha256": "46075c0d1d29eb28",
+      "mutants": [
+        "mutant_M12_drop_conjugacy_disjoint_fails_on_S3"
+      ],
+      "yaml": "Carbon_NonAbelian2BGAGirth6Conjugacy.formalization.yaml"
+    },
+    {
+      "file": "Carbon_NonAbelian2BGASandwich.lean",
+      "sha256": "b971e858b8e1672e",
+      "mutants": [
+        "mutant_M9_leftReg_noncomm_on_S3"
+      ],
+      "yaml": "Carbon_NonAbelian2BGASandwich.formalization.yaml"
+    },
+    {
+      "file": "Carbon_NonAbelianBilateralOrbitAut.lean",
+      "sha256": "c5327a5ab6ca4e38",
+      "mutants": [
+        "mutant_M13_drop_centralizer_breaks_left_equivariance_on_S3"
+      ],
+      "yaml": "Carbon_NonAbelianBilateralOrbitAut.formalization.yaml"
+    },
+    {
+      "file": "Carbon_NonUnitTheorem1D.lean",
+      "sha256": "885143f6c2a1e465",
+      "mutants": [
+        "mutant_M6_missing_gcd_gt_one_is_false"
+      ],
+      "yaml": "Carbon_NonUnitTheorem1D.formalization.yaml"
+    },
+    {
+      "file": "Carbon_OrderedMITMSplitBijection.lean",
+      "sha256": "e4bfae93adaa48f5",
+      "mutants": [
+        "mutant_M18_drop_order_breaks_uniqueness"
+      ],
+      "yaml": "Carbon_OrderedMITMSplitBijection.formalization.yaml"
+    },
+    {
+      "file": "Carbon_SafePrimeMod6Rebase.lean",
+      "sha256": "af8f438c7465cedd",
+      "mutants": [
+        "mutant_M5_relaxed_gt2_safe_prime_is_false"
+      ],
+      "yaml": "Carbon_SafePrimeMod6Rebase.formalization.yaml"
+    },
+    {
+      "file": "Carbon_Sandwich216DecoupledSchedule.lean",
+      "sha256": "89d33d90b771321e",
+      "mutants": [
+        "mutant_M14_unflipped_ZR_breaks_order_iff"
+      ],
+      "yaml": "Carbon_Sandwich216DecoupledSchedule.formalization.yaml"
+    },
+    {
+      "file": "Carbon_UnitBranchFonollosa.lean",
+      "sha256": "45291c684f79b297",
+      "mutants": [
+        "mutant_M1_widened_upper_endpoint_is_false"
+      ],
+      "yaml": "Carbon_UnitBranchFonollosa.formalization.yaml"
+    },
+    {
+      "file": "Carbon_VectorizedLeafAndGL1.lean",
+      "sha256": "f82e963e96680fc0",
+      "mutants": [
+        "mutant_M7_nonunit_scaling_is_false"
+      ],
+      "yaml": "Carbon_VectorizedLeafAndGL1.formalization.yaml"
+    }
+  ]
+}
