@@ -1,23 +1,17 @@
 # qforge-lab-carbon-lean-c34prep
 
-Carbon Lean 4.36 proofs for qforge-lab Campaign 34 prep/closure (`#1`–`#19`).
+Carbon/Cobalt Lean 4.36 dual-kernel proofs for qforge-lab (`#1`–`#38`).
 
 ## Guardrails
-
 - `QPU = false`
 - `clay_proof = 0`
 - Standard Lean axioms only: `propext`, `Classical.choice`, `Quot.sound`
-- No RSA/AES compromise claims
+- No RSA/AES compromise claims; no quantum-supremacy claims
+- Aliases: `node-a` / `node-b` / `qforge-lab`
 
-## Proofs `#16`–`#19` (this fast-forward)
+## This fast-forward (`19 -> 38`)
+Adds proofs `#20`–`#38`, including analytic `N_min(11) >= 1027` and zero-GPU analytic kills of `N = 1029, 1030, 1035` (see `README_PATCH.md`).
+Comparator v3.2: `34/34` Anneal SpecPreflight self-tests; `38` verified nanoda logs for the pushed suite.
+**Excluded:** Proof `#39` `Carbon_PairwiseCoprimeAndZeta6Antipodal_N1027_N1032.lean` (`taint_bits=1`, missing verified nanoda log).
 
-| # | File | Notes |
-|---|------|-------|
-| 16 | `lean/Carbon_FonollosaV3ReflectionAndLookahead.lean` | On-disk Proof #16 (Neon brief alias `Exact2BGADecoupledOrbit` was not present as a filename) |
-| 17 | `lean/Carbon_DisjointInfoSetBrouwerZimmermann.lean` | |
-| 18 | `lean/Carbon_OrderedMITMSplitBijection.lean` | |
-| 19 | `lean/Carbon_DeadCosetCapClosure.lean` | sha256 starts `60c28c02…` + formalization yaml |
-
-Independent check: `lean436-check.sh` + `nanoda_bin` → `LEAN_OK_NANODA_OK`, 0 sorry, 0 warnings, planted `1=2` rejected. `lean_comparator_v3` self-tests PASS (see `receipts/lean_comparator_v3_audit.json`).
-
-Aliases: authored/audited in the qforge-lab lane (`node-a` / `node-b`).
+Also bundles `qforge_anneal_profile_v1` Rust crate sources and AK2.2 receipt (`Tier-1 78→94`, total `139→155`, `4/4` mutants rejected).

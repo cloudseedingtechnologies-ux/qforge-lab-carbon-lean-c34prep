@@ -1,0 +1,1 @@
+EXCLUDED from this FF: Carbon_PairwiseCoprimeAndZeta6Antipodal_N1027_N1032.lean (Proof #39) — Comparator v3.2 taint_bits=1 (MISSING_VERIFIED_NANODA_LOG). Directory audit total_taint_bits=1 comes only from that file; #20-#38 are taint_bits=0.

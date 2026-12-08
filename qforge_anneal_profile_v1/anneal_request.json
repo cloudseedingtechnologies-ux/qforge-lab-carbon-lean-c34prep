@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "profile": "v1_scalar",
+  "crate_root": "src/lib.rs",
+  "target_triple": "x86_64-unknown-linux-gnu",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "external_kernels": ["nanoda_bin", "con-ron"],
+  "tcb_waivers": [
+    {
+      "id": "clz_shift_budget_bridge_u32_u64",
+      "scope": ["div_exact_shift_u32", "modinv_binary_u32", "frobenius_tau_u32"],
+      "reason": "Dynamic Rust leading_zeros() shift budget k = max(0, clz(den) - clz(num|1)) satisfies num < den * 2^(k+1) and den << k does not overflow u32/u64; verified analytically and via 25,000-modulus differential test pending live google/anneal MIR extraction."
+    },
+    {
+      "id": "modinv_i64_no_wrap_bridge",
+      "scope": ["modinv_binary_u32"],
+      "reason": "Lean models extEuclidShiftLoop over unbounded Int with Euclidean mod; Rust uses i64 wrapping ops and single-step x1 + m normalization (|x1| <= m/2 < 2^31 << 2^63); verified analytically across worst-case u32 Fibonacci pairs and 25,000-modulus differential test pending MIR extraction."
+    }
+  ],
+  "proof_bindings": [
+    {
+      "rust_fn": "barrett_mul_mod_u32",
+      "lean_module": "Cobalt_AnnealProfileV1_StarlightBarrettInvolution.lean",
+      "theorem": "starlight_barrett_and_frobenius_involution_exact",
+      "part": "left"
+    },
+    {
+      "rust_fn": "frobenius_tau_u32",
+      "lean_module": "Cobalt_AnnealProfileV1_StarlightBarrettInvolution.lean",
+      "theorem": "starlight_barrett_and_frobenius_involution_exact",
+      "part": "right"
+    },
+    {
+      "rust_fn": "frobenius_tau_u32::u64_shift_mod_loop",
+      "lean_module": "Carbon_AnnealProfileV1_DivisionFreeFrobeniusRefinement.lean",
+      "theorem": "anneal_profile_v1_division_free_full_refinement",
+      "part": "div_general"
+    },
+    {
+      "rust_fn": "div_exact_shift_u32",
+      "lean_module": "Carbon_AnnealProfileV1_DivisionFreeFrobeniusRefinement.lean",
+      "theorem": "anneal_profile_v1_division_free_full_refinement",
+      "part": "div_general"
+    },
+    {
+      "rust_fn": "stein_gcd_u32",
+      "lean_module": "Carbon_AnnealProfileV1_DivisionFreeFrobeniusRefinement.lean",
+      "theorem": "anneal_profile_v1_division_free_full_refinement",
+      "part": "stein_gcd"
+    },
+    {
+      "rust_fn": "modinv_binary_u32",
+      "lean_module": "Carbon_AnnealProfileV1_DivisionFreeFrobeniusRefinement.lean",
+      "theorem": "anneal_profile_v1_division_free_full_refinement",
+      "part": "modinv_shift"
+    },
+    {
+      "rust_fn": "fonollosa_mod4_empty_bucket_prune",
+      "lean_module": "Carbon_Mod4EmptyBucketPruneAndMod8Check.lean",
+      "theorem": "mod4_empty_bucket_subtree_prune_soundness",
+      "part": "right"
+    }
+  ],
+  "QPU": false,
+  "clay_proof": 0
+}

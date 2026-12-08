@@ -1,0 +1,10 @@
+[package]
+name = "qforge_anneal_profile_v1"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Pointer-free scalar Rust Profile-v1 verification kernels for QForge (Starlight Barrett/Frobenius + Fonollosa mod-4/mod-8 pruning), ready for google/anneal cargo-anneal verify."
+
+[lib]
+name = "qforge_anneal_profile_v1"
+path = "src/lib.rs"
