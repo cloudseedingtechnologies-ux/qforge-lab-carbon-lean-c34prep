@@ -46,7 +46,6 @@ print(cmp.audit_directory(Path('lean'), Path('/path/to/out/audit.json')))
 ## Scope and limits
 
 - Classical formal mathematics only; no quantum hardware used.
-- Not a claim about open Millennium problems.
 - `#42` raises `N_min(11) >= 1028`; it does not settle the exact minimum.
 - Wave 33 CPU DP kills beyond 1027 live in `qforge-lab-fonollosa-n11-analytic-1028` and stay labeled CPU-exact-DP, not Lean theorems here.
 - `#41` MED-1 (4-lane vs 8-lane pack) is disclosed.
