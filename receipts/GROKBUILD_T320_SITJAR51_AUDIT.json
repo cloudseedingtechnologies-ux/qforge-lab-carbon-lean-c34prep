@@ -1,0 +1,27 @@
+{
+ "task": "t320u",
+ "date": "2026-12-09",
+ "auditor": "Charmander",
+ "file": "Cobalt_FullSitjarBound_Nmin11Ge1127.lean",
+ "sha256": "90c50b9ef2e31a6b3ca7e31b0134f5c21dd64cbeee2b0f5123ab1a2329500453",
+ "lean436_nanoda": "LEAN_OK_NANODA_OK; 7684 decls; axioms {propext, Classical.choice, Quot.sound} for sitjar_full_max_lower_bound, sitjar_n11_ge_1127, sitjar_n12_ge_2235, mutant_M51",
+ "forbidden_tokens": "no sorry/admit/set_option/native_decide/axiom/ofReduce/unsafe/macro/elab/syntax in code (only the word in the doc comment, line 6)",
+ "validfonset_def": "normalized text identical to all 27 vault files that define it",
+ "plants": {
+  "1=2": "LEAN_FAIL rc=1",
+  "mutant_flip (12<12)": "LEAN_FAIL rc=1",
+  "n=4 counterexample derived from mutant": "LEAN_OK_NANODA_OK"
+ },
+ "brute_force": {
+  "valid({0,1,3,7} mod 12, n=4)": true,
+  "Nmin(4)": 12,
+  "Nmin(5)": 28,
+  "beta": {
+   "5": 24,
+   "11": 1127,
+   "12": 2235
+  }
+ },
+ "comparator_v3_2": "count=51 verified_nanoda_logs=51 total_taint_bits=0 selftest=34; per-file sha/decls/taint identical to Cobalt's wave35 receipt",
+ "QPU": false
+}

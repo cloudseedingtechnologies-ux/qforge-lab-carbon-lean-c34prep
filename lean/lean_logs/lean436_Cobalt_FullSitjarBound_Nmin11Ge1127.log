@@ -1,0 +1,24 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=verify_carbon/Cobalt_FullSitjarBound_Nmin11Ge1127.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-09T12:01:30-08:00
+print_axioms_in_file=yes
+'sitjar_full_max_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sitjar_n11_ge_1127' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sitjar_n12_ge_2235' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M51_n4_valid_at_N12_refutes_sitjar_without_ge5' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=5
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=at_most_two_swap_pairs double_add_b0_not_mem_subset_sums inal_doubles_lemma inal_lower_bound_two_pow inal_subset_sum_injective multiset_sum_replicate_props mutant_M51_n4_valid_at_N12_refutes_sitjar_without_ge5 no_sum_two_doubles_add_b0_eq_sumB no_sum_two_doubles_eq_sumB sitjar_cyclic_lower_bound sitjar_full_max_lower_bound sitjar_lem_G2 sitjar_linear_branch_two_n_sub_two sitjar_n10_ge_569 sitjar_n11_ge_1127 sitjar_n12_ge_2235 sitjar_n5_ge_24 sitjar_n6_ge_42 sitjar_n7_ge_76 sitjar_n8_ge_147 sitjar_n9_ge_288 sum_powerset_card_sdiff_sub_one ValidFonSet validFonSet_no_relation validFonSet_translate zmod_two_mul_eq_zero_iff zmod_unique_order_two 
+export_decls_requested=27
+olean_rc=0 export_rc=0 export_bytes=38267541
+nanoda_checked_decls=7684
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-09T12:01:43-08:00
