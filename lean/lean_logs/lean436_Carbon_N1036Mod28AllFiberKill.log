@@ -1,0 +1,26 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1036Mod28AllFiberKill.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T23:15:58-08:00
+print_axioms_in_file=yes
+/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1036Mod28AllFiberKill.lean:466:24: warning: exponent 308 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1036Mod28AllFiberKill.lean:531:52: warning: exponent 308 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1036Mod28AllFiberKill.lean:629:64: warning: exponent 308 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1036Mod28AllFiberKill.lean:801:2: warning: exponent 308 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'n1036_mod28_all_fiber_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M49_q38_permits_n1036_witness' depends on axioms: [propext]
+compile_cmd=lake env lean rc=0 wall_s=208
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=actMask4 agl7Pairs anyGt28 anyGt37 atH7 BIAS37 canonH7 checkOrbit01 checkOrbitH7 checkShiftsAux28 colMaskOfSet crtT4 crtT7 crtU4 crtU7 crtV7 dpMaskShift28 dpMaskShiftAux28 genComps7 h7RedOK HIGH10 invMod7 isCanonCol01 L0_agl4_gauge_exists L0_all_canonH7_killed L0_allH7_reduces L0_canonH7_head_ge2 L0_glue_k2 L0_o00 L0_o00_3_12 L0_o00_3_3 L0_o00_3_5 L0_o00_3_6 L0_o00_5_10 L0_o00_5_3 L0_o00_5_5 L0_o01 L0_o01_3_12 L0_o01_3_3 L0_o01_3_5 L0_o01_3_6 L0_o01_5_10 L0_o01_5_3 L0_o01_5_5 L0_o02 L0_o03 L0_o04 L0_o05 L0_o06 L0_o07 L0_o08 L0_o09 L0_o10 L0_o11 L0_o12 L0_o13 L0_o14 L0_o15 L0_o16 L0_o17 L0_o18 L0_o19 L0_o20 L0_o21 L0_o22 L0_o23 L0_o24 L0_o25 L0_o26 L0_o27 L0_o28 L0_o29 L0_o30 L0_o31 L0_o32 L0_o33 L0_o34 L0_o35 L0_o36 L0_o37 L0_o38 L0_o39 L0_o40 L0_o41 L0_o42 L0_o43 L0_o44 L0_o45 L0_o46 L0_o47 L0_o48 L0_o49 L0_o50 L0_o51 L0_o52 L0_o53 L0_o54 L0_o55 L0_red_0_0 L0_red_0_1 L0_red_0_2 L0_red_0_3 L0_red_1_0 L0_red_1_1 L0_red_1_2 L0_red_1_3 L0_red_2_0 L0_red_2_1 L0_red_2_2 L0_red_2_3 L0_red_3_0 L0_red_3_1 L0_red_3_2 L0_red_3_3 L1_anyGt37_sound L1_bias37_lanes L1_bias37_lt L1_colMaskOfSet_lt16 L1_colMaskOfSet_mem_masksOfPop4 L1_colMaskOfSet_testBit L1_crt28_props L1_dpMaskShift28_eq_card L1_high10_lanes L1_high10_lt L1_high10_testBit_of_lt L1_init_spec L1_lane11_add_no_carry L1_lane11_eq_div_mod L1_lane11_testBit L1_lt_two_pow_of_testBit L1_mask308_testBit L1_mem_setOfMask28 L1_one_lt_pow308 L1_pow308_split L1_pushCell28_sound L1_pushColMask28_sound L1_rot28_spec L1_step28_finset L1_step28_spec L1_testBit_one_shiftLeft L1_walkColsFrom28_sound L1_zmod28_sub_val L2_c7_le_3_of_all28 L2_fiber28_in_1036_card L2_finset_val_sum L2_multiset_sub_sum L2_nat_mod1036_cast28 L2_pi28_inj_and_all28_fiber_bound L2_pi28_sub L2_pi28_sum L2_powerset_inj L2_translate_zero L3_lift_agl4_to_zmod28 L3_lift_agl7_to_zmod28 L3_list_sum_range L3_mem_genComps7 L3_unit28_inv lane11 MASK308 maskKilledAt28 masksOfPop4 mutant_M49_q38_permits_n1036_witness n1036_mod28_all_fiber_impossible ONES11 permH7 pushCell28 pushColMask28 rot28 setOfMask28 step28 translateZeroEmb ValidFonSet walkColsFrom28 
+export_decls_requested=173
+olean_rc=0 export_rc=0 export_bytes=38606403
+nanoda_checked_decls=8064
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T23:23:06-08:00

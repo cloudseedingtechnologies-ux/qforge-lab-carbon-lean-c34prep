@@ -1,0 +1,22 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Cobalt_Mod6AllOccupancy_And_C2Le8_Q175.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T19:15:21-08:00
+print_axioms_in_file=yes
+'mod6_all_occupancy_and_c2_le_8_of_q_le_175' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M47_q176_breaks_all_four_mod6_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=21
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=allRangeLe checkH0 checkHist6 dp6Shift goodMod6Bounds Hist6.get kills175Hist6 L0_allRangeLe_sound L1_all_hist6_sound L1_h0_0 L1_h0_1 L1_h0_10 L1_h0_11 L1_h0_2 L1_h0_3 L1_h0_4 L1_h0_5 L1_h0_6 L1_h0_7 L1_h0_8 L1_h0_9 L2_finset_val_sum L2_multiset_sub_sum L2_powerset_inj L2_translate_zero L2_vec6_anyGt_iff L2_vec6Step_get L4_valid6q_all_fibers_le_q L4_vec6AddMul_slice L4_vec6Step_finset mod6_all_occupancy_and_c2_le_8_of_q_le_175 mutant_M47_q176_breaks_all_four_mod6_bounds translateZeroEmb ValidFonSet vec6AddMul Vec6.anyGt Vec6.get vec6Init vec6Step 
+export_decls_requested=39
+olean_rc=0 export_rc=0 export_bytes=28873399
+nanoda_checked_decls=6201
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T19:16:10-08:00

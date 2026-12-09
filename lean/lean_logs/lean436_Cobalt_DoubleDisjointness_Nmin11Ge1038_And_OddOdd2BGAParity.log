@@ -1,0 +1,25 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Cobalt_DoubleDisjointness_Nmin11Ge1038_And_OddOdd2BGAParity.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T22:47:36-08:00
+print_axioms_in_file=yes
+'cobalt_double_disjointness_n1028_n1031_n1033_and_odd_odd_2bga_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'mutant_M50a_odd_double_bound_cannot_jump_to_n_plus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M50b_even_col_weight_permits_odd_codeword' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=4
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=cobalt_double_disjointness_n1028_n1031_n1033_and_odd_odd_2bga_parity hammingWt L1_finset_val_sum L1_multiset_sub_sum L1_powerset_inj L1_translate_zero L2_double_bound_even L2_double_bound_odd L2_double_not_subset_sum L3_odd_col_weight_ker_even L3_odd_odd_2bga_even_parity L3_zmod2_sum_eq_hammingWt mutant_M50a_odd_double_bound_cannot_jump_to_n_plus_1 mutant_M50b_even_col_weight_permits_odd_codeword translateZeroEmb ValidFonSet 
+export_decls_requested=16
+olean_rc=0 export_rc=0 export_bytes=33476708
+nanoda_checked_decls=7735
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T22:47:49-08:00

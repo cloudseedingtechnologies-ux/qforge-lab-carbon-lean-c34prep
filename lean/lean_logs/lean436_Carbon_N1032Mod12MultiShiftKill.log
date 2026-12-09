@@ -1,0 +1,22 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1032Mod12MultiShiftKill.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T19:03:19-08:00
+print_axioms_in_file=yes
+'n1032_mod12_multishift_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M46_q87_permits_mod12_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=36
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=checkQ0 checkQ0Q1 dp12Shift genMod3Quads genMod3QuadsFixed0 Hist12.get kills86Hist12 L0_list_all_split L1_all_norm_slices_killed L1_c0_1_a L1_c0_1_b L1_c0_1_c L1_c0_2_a1 L1_c0_2_a2 L1_c0_2_b1 L1_c0_2_b2 L1_c0_2_b3 L1_c0_2_c1 L1_c0_2_c2 L1_c0_2_c3 L1_c0_3_a L1_c0_3_b1 L1_c0_3_b2 L1_c0_3_c1 L1_c0_3_c2 L1_mem_genMod3Quads L2_finset_val_sum L2_multiset_neg_sum L2_multiset_sub_sum L2_powerset_inj L2_translate_zero L2_validFonSet_neg L2_vec12_anyGt_iff L2_vec12Init_get L2_vec12Step_get L3_fiber_pigeonhole_1032 L4_valid1032_all_fibers_le_86 L4_vec12AddMul_slice L4_vec12Step_finset makeHist12 mutant_M46_q87_permits_mod12_histogram n1032_mod12_multishift_impossible negEmb translateZeroEmb ValidFonSet vec12AddMul Vec12.anyGt Vec12.get vec12Init vec12Step 
+export_decls_requested=50
+olean_rc=0 export_rc=0 export_bytes=37386812
+nanoda_checked_decls=7368
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T19:04:43-08:00

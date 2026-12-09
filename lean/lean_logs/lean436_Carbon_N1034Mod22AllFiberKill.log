@@ -1,0 +1,22 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1034Mod22AllFiberKill.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T22:55:26-08:00
+print_axioms_in_file=yes
+'n1034_mod22_all_fiber_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M48_q48_permits_n1034_witness' depends on axioms: [propext]
+compile_cmd=lake env lean rc=0 wall_s=84
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=actEv11 actEv11Aux agl11Units allOddPicksKilledInc canonEv13 checkEvOrbit checkEvTree checkShiftsAux dpMaskShift22 dpMaskShiftAux expandEv11 expandEv11Aux L0_all_canonEv13_killed L0_checkEvTree_spec L0_ev00 L0_ev01 L0_ev02 L0_ev03 L0_ev04 L0_ev05 L0_ev06 L0_ev07 L0_ev08 L0_ev09 L0_ev10 L0_ev11 L0_ev12 L0_every_ev11_reduces L0_evTree0 L0_evTree1 L0_evTree2 L0_evTree3 L0_evTree4 L0_evTree5 L0_evTree6 L0_evTree7 L1_add_eq_lor_of_disjoint L1_allOddPicksKilledInc_sound L1_dpMaskShift22_eq_card L1_mem_setOfMask22 L1_testBit_one_shiftLeft L1_vec22_anyGt_iff L1_vec22_get_step L1_vec22_step_finset L1_zmod22_sub_val L2_double_not_subset_sum L2_fiber22_in_1034_card L2_finset_val_sum L2_multiset_sub_sum L2_n1034_parity_le_9 L2_nat_mod1034_cast22 L2_pi22_inj_and_all22_fiber_bound L2_pi22_sub L2_pi22_sum L2_powerset_inj L2_translate_zero L3_actEv11_testBit L3_canonEv13_bit0 L3_expandEv11_testBit L3_lift_agl11_to_zmod22 L3_pop11_eq_card L3_unit22_inv maskKilledAt mutant_M48_q48_permits_n1034_witness n1034_mod22_all_fiber_impossible pop11 pop11Aux reducesToCanon13 setOfMask22 translateZeroEmb ValidFonSet Vec22.anyGt Vec22.get Vec22.init Vec22.step 
+export_decls_requested=75
+olean_rc=0 export_rc=0 export_bytes=37790165
+nanoda_checked_decls=7415
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T22:58:59-08:00

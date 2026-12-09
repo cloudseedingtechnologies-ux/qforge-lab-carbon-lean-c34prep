@@ -1,0 +1,22 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1040Mod13MultiShiftKill.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T19:04:43-08:00
+print_axioms_in_file=yes
+'n1040_mod13_multishift_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M45_q81_permits_mod13_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=40
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=allRangeLe crtUnit1040 crtUnitInv1040 dfs13_10 dfs13_11 dfs13_12 dfs13_2 dfs13_3 dfs13_4 dfs13_5 dfs13_6 dfs13_7 dfs13_8 dfs13_9 dfs13Start dp13Shift Hist13.get kills80Hist13 kills80Rest L0_allRangeLe_2 L0_allRangeLe_3 L0_allRangeLe_sound L1_dfs13Start_all_true L1_dfs13Start_sound L1_midpoint13_killed L1_trie_2_1 L1_trie_2_2_00 L1_trie_2_2_01 L1_trie_2_2_02 L1_trie_2_2_10 L1_trie_2_2_11 L1_trie_2_2_12 L1_trie_2_2_2 L1_trie_3_1 L1_trie_3_2_0 L1_trie_3_2_1 L1_trie_3_2_2 L1_trie_3_3_0 L1_trie_3_3_1 L1_trie_3_3_2 L1_trie_3_3_3 L1_trie_4_1 L1_trie_4_2_0 L1_trie_4_2_1 L1_trie_4_2_2 L1_trie_4_3 L1_trie_4_4 L1_trie_5_1 L1_trie_5_2 L1_trie_5_3 L1_trie_5_4 L1_trie_5_5 L2_crtUnit_spec L2_finset_val_sum L2_multiset_mul_sum L2_multiset_sub_sum L2_powerset_inj L2_translate_zero L2_validFonSet_mulUnit L2_validFonSet_neg L2_vec13_anyGt_iff L2_vec13Step_get L3_mod13_cap_le_5 L4_bucket_scale L4_bucket_translate L4_sum_buckets_13 L4_valid1040_all_fibers_le_80 L4_vec13AddMul_slice L4_vec13Step_finset midpointHist13 mulUnitEmb mulUnitEmb_apply mutant_M45_q81_permits_mod13_histogram n1040_mod13_multishift_impossible negEmb translateZeroEmb ValidFonSet vec13AddMul Vec13.anyGt Vec13.get vec13Init vec13Step vStart13 
+export_decls_requested=83
+olean_rc=0 export_rc=0 export_bytes=38713598
+nanoda_checked_decls=7285
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T19:06:15-08:00

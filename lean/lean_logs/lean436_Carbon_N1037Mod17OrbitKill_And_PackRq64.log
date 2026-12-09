@@ -1,0 +1,23 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_N1037Mod17OrbitKill_And_PackRq64.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T22:54:28-08:00
+print_axioms_in_file=yes
+'n1037_analytic_impossibility_and_pack_rq64_or_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M44_q257_or_bleeds_into_next_lane' depends on axioms: [propext]
+'mutant_M44b_q62_permits_mod17_subset' depends on axioms: [propext, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=26
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=comp11List dpFold17 kills61List L0_255_testBit L0_lt_two_pow_of_testBit L0_shifted_lane_testBit L0_shifted_lane_testBit_eq L0_shifted_lane_testBit_ge64 L0_shifted_lane_testBit_ne L1_packRq64Or_and_orLane64_spec L2_all_694_normal_forms_exceed_61 L2_b1_q1 L2_b1_q2 L2_b1_q3 L2_b1_q4 L2_b2_3 L2_b2_4 L2_b2_5 L2_b2_6 L2_b2_7 L2_b2_8 L2_dpFold17_eq_card_zero_sum L2_list_all_split L2_vec17Init_get L2_vec17Step_get L2_zmod17_exists_inv L2_zmod17_neg_sub_val L3_branch12_from_01a L3_branch1_hit L3_every_6subset_maps_to_nfAll694 L3_mem_pairsOfList_of_sorted L3_mem_rangeFrom L3_mem_triplesOfList_of_sorted L4_fiber17_in_1037_card L4_finset_val_sum L4_multiset_sub_sum L4_nat_mod1037_cast17 L4_pi17_sub L4_pi17_sum L4_powerset_inj L4_translate_zero L5_n1037_impossible mutant_M44b_q62_permits_mod17_subset mutant_M44_q257_or_bleeds_into_next_lane n1037_analytic_impossibility_and_pack_rq64_or_refinement nfAll694 nfBranch1 nfBranch2At orLane64 packRq64Or pairsOfList rangeFrom translateZeroEmb triplesOfList univList17 unpackRq64Lane ValidFonSet vec17AnyGt Vec17.get vec17Init vec17Step 
+export_decls_requested=61
+olean_rc=0 export_rc=0 export_bytes=42150313
+nanoda_checked_decls=8064
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T22:55:26-08:00

@@ -477,8 +477,15 @@ def audit_directory(vc_dir: Path, out_json: Path, write_yaml_dir: Optional[Path]
 
 
 if __name__ == "__main__":
-    vc = Path("/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon")
-    rep = audit_directory(vc, vc / "lean_comparator_v3_1_anneal_audit.json")
+    import argparse
+    default_vc = Path("/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon")
+    ap = argparse.ArgumentParser(description="QForge Comparator v3.2 Anneal-Hardened Dual-Kernel Lean Audit")
+    ap.add_argument("--vc-dir", type=Path, default=default_vc)
+    ap.add_argument("--out-json", type=Path, default=None)
+    ap.add_argument("--write-yaml-dir", type=Path, default=None)
+    args = ap.parse_args()
+    out_json = args.out_json if args.out_json is not None else (args.vc_dir / "lean_comparator_v3_1_anneal_audit.json")
+    rep = audit_directory(args.vc_dir, out_json, write_yaml_dir=args.write_yaml_dir)
     print(
         f"COMPARATOR_V3_2_ANNEAL_PASS count={rep['count']} nanoda_logs={rep['verified_nanoda_logs']} "
         f"selftest={rep['selftest_checks']} taint_bits={rep['total_taint_bits']}"
