@@ -48,7 +48,8 @@ print(cmp.audit_directory(Path('lean'), Path('/path/to/out/audit.json')))
 ## Scope and limits
 
 - Classical formal mathematics only; no quantum hardware used.
-- `#42`–`#50` raise the bound to `N_min(11) >= 1038`; `N = 1038` and `N = 1039` stay open, so the exact minimum is not settled.
+- `#42`–`#50` raise the machine-checked bound to `N_min(11) >= 1038`; `N = 1038` and `N = 1039` are not covered by this Lean chain.
+- Literature context: Sitjar's paper ([doi:10.5281/zenodo.24228247](https://doi.org/10.5281/zenodo.24228247), 2026-11-14; not formalized, not peer-reviewed as far as we know) proves the stronger `N_min(11) >= 1127`, and Fonollosa ([arXiv:2607.08366](https://arxiv.org/abs/2607.08366)) conjectures `f(11) = 2040`. What this suite adds is the machine-checked dual-kernel version of the weaker bound.
 - Wave 33 CPU DP kills beyond 1027 live in `qforge-lab-fonollosa-n11-analytic-1028` and stay labeled CPU-exact-DP, not Lean theorems here.
 - `#41` MED-1 (4-lane vs 8-lane pack) is disclosed.
 
