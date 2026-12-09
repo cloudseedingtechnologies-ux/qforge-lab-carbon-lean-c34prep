@@ -1,1 +1,1 @@
-EXCLUDED from this FF: Carbon_PairwiseCoprimeAndZeta6Antipodal_N1027_N1032.lean (Proof #39) — Comparator v3.2 taint_bits=1 (MISSING_VERIFIED_NANODA_LOG). Directory audit total_taint_bits=1 comes only from that file; #20-#38 are taint_bits=0.
+C35 closure fast-forward (2026-12-08): proofs #39..#43 + RO-safe Comparator v3.2 are now shipped. Prior catch-up HOLD on #39 (missing nanoda log) is closed. taint_bits = 0 on 43/43 Comparator audit.
