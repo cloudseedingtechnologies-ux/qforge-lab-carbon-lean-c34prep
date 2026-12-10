@@ -1,0 +1,25 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=verify_carbon/Cobalt_SharperThanSitjar_Nmin11Ge1151.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-09T22:16:50-08:00
+print_axioms_in_file=yes
+'cobalt_sharper_cyclic_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n11_ge_1151' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n12_ge_2275' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n10_ge_584' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M53_n5_N28_hits_m_sub_1_outside_Dp' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=4
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=checkUniqueN28 checkUniqueN28_true cobalt_caseA_U_hit_le_m_sub_1 cobalt_caseA_U_nonDp_hit_le_m_sub_2 cobalt_caseB_U_hit_le_m_sub_2 cobalt_n10_ge_584 cobalt_n11_ge_1151 cobalt_n12_ge_2275 cobalt_sharper_cyclic_lower_bound hit_snd_injOn hit_step_universal inal_doubles_lemma inal_subset_sum_injective multiset_sum_replicate_props mutant_M53_n5_N28_hits_m_sub_1_outside_Dp sitjar_lem_G2 sum_powerset_card_sdiff_sub_one unique_n28_counts ValidFonSet validFonSet_no_relation validFonSet_translate zmod_double_fiber_card_le_two zmod_no_disjoint_order2_pairs zmod_unique_order_two 
+export_decls_requested=24
+olean_rc=0 export_rc=0 export_bytes=40246143
+nanoda_checked_decls=7927
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-09T22:17:02-08:00

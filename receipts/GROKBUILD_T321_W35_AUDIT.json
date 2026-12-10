@@ -1,0 +1,77 @@
+{
+ "task": "t321u",
+ "date": "2026-12-09",
+ "auditor": "Charmander (independent audit of Cobalt Wave 35)",
+ "QPU": false,
+ "lean": {
+  "Cobalt_SharperThanSitjar_Nmin11Ge1151.lean": {
+   "sha256": "7f7bd6121d3f8176e0dd4d2eefb2355d5f45b8ea3db5a99176cb8771f1f5d9e7",
+   "result": "LEAN_OK_NANODA_OK",
+   "nanoda_decls": 7927,
+   "axioms": "propext, Classical.choice, Quot.sound",
+   "statement": "theorem cobalt_sharper_cyclic_lower_bound {N n} [NeZero N] (hn : 6 ≤ n) {A : Finset (ZMod N)} (hA : ValidFonSet N n A) : 2^(n-1) + (2^(n-1) - n + (n-4))/(n-3) ≤ N",
+   "plants": {
+    "1=2": "LEAN_FAIL",
+    "n11 corollary raised to 1152": "LEAN_FAIL",
+    "hn weakened to 5 ≤ n": "LEAN_FAIL",
+    "mutant M53 conclusion negated": "LEAN_FAIL"
+   }
+  },
+  "Cobalt_PeelOpen32LyapunovCoherence.lean": {
+   "sha256": "f68d2a5c15bbd2fba1905a07a2dc15cb2c3a9bd5f49d357963403bb079dbbd58",
+   "result": "LEAN_OK_NANODA_OK",
+   "nanoda_decls": 6012,
+   "axioms": "propext, Classical.choice, Quot.sound"
+  },
+  "Cobalt_FullSitjarBound_Nmin11Ge1127.lean": {
+   "sha256": "90c50b9ef2e31a6b3ca7e31b0134f5c21dd64cbeee2b0f5123ab1a2329500453",
+   "result": "LEAN_OK_NANODA_OK (t320 audit)",
+   "nanoda_decls": 7684
+  }
+ },
+ "forbidden_tokens": "none in code (sorry/admit/set_option/native_decide/axiom/ofReduce/unsafe/extern/macro/elab/syntax/notation); words appear only in doc comments",
+ "validfonset_def": "normalized text identical across all 28 vault files that define it, including #53",
+ "comparator_v3_2": "count=53 verified_nanoda_logs=53 total_taint_bits=0 selftest=34; per-file sha/taint/decls identical to Cobalt's 53of53 receipt; #51-#53 logs are this audit's own runs",
+ "brute_force": {
+  "Nmin(3..6)": {
+   "3": 6,
+   "4": 12,
+   "5": 28,
+   "6": 60
+  },
+  "n7_no_valid_set_for_N_le_78": true,
+  "fonollosa_witness_valid_at_f(n)": {
+   "5": true,
+   "6": true,
+   "7": true,
+   "8": true
+  },
+  "formula_53": {
+   "6": 41,
+   "7": 79,
+   "8": 152,
+   "9": 298,
+   "10": 584,
+   "11": 1151,
+   "12": 2275
+  },
+  "known_Nmin": {
+   "5": 28,
+   "6": 60,
+   "7": 124,
+   "8": 248,
+   "9": 504
+  },
+  "formula_below_known_Nmin_all": true
+ },
+ "beats_sitjar_theorem_A": "n >= 7 (n=6: 41 < 42)",
+ "mcnemar_tool": {
+  "selftest_B_eq_BO": true,
+  "selftest_matches_receipt": true,
+  "synthetic_input_B_eq_BO": true,
+  "input_dir_unchanged": true,
+  "max_rel_err_p_vs_scipy_and_fractions": 3.1e-12,
+  "holm_matches_independent": true,
+  "attribution_trap": "C_vs_B and D_vs_C not significant after Holm; verdict does not credit Coset-LSE or Peel"
+ }
+}

@@ -1,0 +1,24 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=verify_carbon/Cobalt_PeelOpen32LyapunovCoherence.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-09T22:16:42-08:00
+print_axioms_in_file=yes
+'peel_preserves_syndrome_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'peel_open_cap_strict_lyapunov_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'peel_strict_lyapunov_terminates_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M52_non_strict_lyapunov_allows_two_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=2
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=applyCoherentPeel bndClearedUnsat bndDeltaInt bndNewUnsat hammingWt L1_hammingWt_split L1_zmod2_add_ne_zero_iff L1_zmod2_cases L2_outside_weight_change mutant_M52_non_strict_lyapunov_allows_two_cycle oldUnsatSub peel_open_cap_strict_lyapunov_descent peel_preserves_syndrome_coherence peel_strict_lyapunov_terminates_bound 
+export_decls_requested=14
+olean_rc=0 export_rc=0 export_bytes=24036444
+nanoda_checked_decls=6012
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-09T22:16:49-08:00
