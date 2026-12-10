@@ -1,0 +1,342 @@
+{
+ "audit": "GrokBuild t323 independent audit of Cobalt Wave 36",
+ "date": "2026-12-10",
+ "QPU": false,
+ "uploaded_by_audit": "github only",
+ "lean": {
+  "Cobalt_ParametricRLayerBound_Nmin11Ge1155.lean": {
+   "sha256": "a8019b2095f8c247a615ece29f4b36e9f4e3e276cbd82cbbc988233ddadde1d9",
+   "verdict": "LEAN_OK_NANODA_OK",
+   "nanoda_checked_decls": 8086,
+   "axioms": "propext, Classical.choice, Quot.sound",
+   "forbidden_tokens_in_code": 0,
+   "ValidFonSet_identical_to_proof53": true,
+   "plants_rejected": [
+    "n=11 bound 1156",
+    "1=2 appended",
+    "mutant M54 conclusion flipped"
+   ]
+  },
+  "Cobalt_Z127CircularMaxGapOrbitReduction.lean": {
+   "sha256": "53968c8238638d49aa2b1d00e827ddd3555df5ce8809b4946a38330641136819",
+   "verdict": "LEAN_OK_NANODA_OK",
+   "nanoda_checked_decls": 5392,
+   "axioms": "propext, Classical.choice, Quot.sound",
+   "plants_rejected": [
+    "branch A corollary tightened to <= 107"
+   ],
+   "active_columns_arithmetic": {
+    "A": "7*109=763",
+    "B": "7*112=784"
+   }
+  },
+  "comparator_v3_2": {
+   "count": 55,
+   "verified_nanoda_logs": 55,
+   "total_taint_bits": 0,
+   "selftest_checks": 34,
+   "per_file_fields_match_cobalt_receipt": true
+  }
+ },
+ "formula54_vs_true_Nmin": {
+  "rows": [
+   {
+    "n": 6,
+    "b54": 41,
+    "R": 1,
+    "b53": 41,
+    "sitjarA": 42,
+    "f": 60,
+    "true": 60,
+    "gain_vs_53": 0,
+    "gain_vs_A": -1
+   },
+   {
+    "n": 7,
+    "b54": 79,
+    "R": 1,
+    "b53": 79,
+    "sitjarA": 76,
+    "f": 124,
+    "true": 124,
+    "gain_vs_53": 0,
+    "gain_vs_A": 3
+   },
+   {
+    "n": 8,
+    "b54": 152,
+    "R": 1,
+    "b53": 152,
+    "sitjarA": 147,
+    "f": 248,
+    "true": 248,
+    "gain_vs_53": 0,
+    "gain_vs_A": 5
+   },
+   {
+    "n": 9,
+    "b54": 298,
+    "R": 1,
+    "b53": 298,
+    "sitjarA": 288,
+    "f": 504,
+    "true": 504,
+    "gain_vs_53": 0,
+    "gain_vs_A": 10
+   },
+   {
+    "n": 10,
+    "b54": 584,
+    "R": 1,
+    "b53": 584,
+    "sitjarA": 569,
+    "f": 1016,
+    "true": null,
+    "gain_vs_53": 0,
+    "gain_vs_A": 15
+   },
+   {
+    "n": 11,
+    "b54": 1155,
+    "R": 2,
+    "b53": 1151,
+    "sitjarA": 1127,
+    "f": 2040,
+    "true": null,
+    "gain_vs_53": 4,
+    "gain_vs_A": 28
+   },
+   {
+    "n": 12,
+    "b54": 2288,
+    "R": 2,
+    "b53": 2275,
+    "sitjarA": 2235,
+    "f": 4088,
+    "true": null,
+    "gain_vs_53": 13,
+    "gain_vs_A": 53
+   },
+   {
+    "n": 13,
+    "b54": 4534,
+    "R": 2,
+    "b53": 4505,
+    "sitjarA": 4438,
+    "f": 8184,
+    "true": null,
+    "gain_vs_53": 29,
+    "gain_vs_A": 96
+   },
+   {
+    "n": 14,
+    "b54": 8993,
+    "R": 2,
+    "b53": 8936,
+    "sitjarA": 8823,
+    "f": 16376,
+    "true": null,
+    "gain_vs_53": 57,
+    "gain_vs_A": 170
+   },
+   {
+    "n": 15,
+    "b54": 17873,
+    "R": 3,
+    "b53": 17749,
+    "sitjarA": 17555,
+    "f": 32760,
+    "true": null,
+    "gain_vs_53": 124,
+    "gain_vs_A": 318
+   },
+   {
+    "n": 16,
+    "b54": 35581,
+    "R": 3,
+    "b53": 35288,
+    "sitjarA": 34953,
+    "f": 65520,
+    "true": null,
+    "gain_vs_53": 293,
+    "gain_vs_A": 628
+   },
+   {
+    "n": 17,
+    "b54": 70814,
+    "R": 3,
+    "b53": 70216,
+    "sitjarA": 69632,
+    "f": 131056,
+    "true": null,
+    "gain_vs_53": 598,
+    "gain_vs_A": 1182
+   },
+   {
+    "n": 18,
+    "b54": 140952,
+    "R": 3,
+    "b53": 139809,
+    "sitjarA": 138783,
+    "f": 262128,
+    "true": null,
+    "gain_vs_53": 1143,
+    "gain_vs_A": 2169
+   },
+   {
+    "n": 19,
+    "b54": 280915,
+    "R": 4,
+    "b53": 278527,
+    "sitjarA": 276708,
+    "f": 524272,
+    "true": null,
+    "gain_vs_53": 2388,
+    "gain_vs_A": 4207
+   },
+   {
+    "n": 20,
+    "b54": 560136,
+    "R": 4,
+    "b53": 555128,
+    "sitjarA": 551883,
+    "f": 1048560,
+    "true": null,
+    "gain_vs_53": 5008,
+    "gain_vs_A": 8253
+   },
+   {
+    "n": 21,
+    "b54": 1116652,
+    "R": 4,
+    "b53": 1106830,
+    "sitjarA": 1101005,
+    "f": 2097136,
+    "true": null,
+    "gain_vs_53": 9822,
+    "gain_vs_A": 15647
+   },
+   {
+    "n": 22,
+    "b54": 2226145,
+    "R": 4,
+    "b53": 2207528,
+    "sitjarA": 2197017,
+    "f": 4194288,
+    "true": null,
+    "gain_vs_53": 18617,
+    "gain_vs_A": 29128
+   },
+   {
+    "n": 23,
+    "b54": 4443573,
+    "R": 5,
+    "b53": 4404019,
+    "sitjarA": 4384955,
+    "f": 8388592,
+    "true": null,
+    "gain_vs_53": 39554,
+    "gain_vs_A": 58618
+   },
+   {
+    "n": 24,
+    "b54": 8866929,
+    "R": 5,
+    "b53": 8788065,
+    "sitjarA": 8753331,
+    "f": 16777200,
+    "true": null,
+    "gain_vs_53": 78864,
+    "gain_vs_A": 113598
+   }
+  ],
+  "true_known": {
+   "6": 60,
+   "7": 124,
+   "8": 248,
+   "9": 504
+  },
+  "never_exceeds_true": true,
+  "beats_53_from_n": 11,
+  "asymptotic_ratio_excess_over_2^(n-1)/n": [
+   [
+    24,
+    5,
+    1.3685
+   ],
+   [
+    30,
+    7,
+    1.3784
+   ],
+   [
+    50,
+    14,
+    1.4146
+   ],
+   [
+    100,
+    32,
+    1.492
+   ],
+   [
+    200,
+    73,
+    1.5737
+   ],
+   [
+    400,
+    158,
+    1.6534
+   ],
+   [
+    800,
+    337,
+    1.7243
+   ],
+   [
+    1600,
+    705,
+    1.7847
+   ],
+   [
+    3200,
+    1459,
+    1.8345
+   ]
+  ],
+  "asymptotic_claim_formalized": false
+ },
+ "exact_d18_certifier": {
+  "verdict": "PASS (C++ certifier, not a formal proof)",
+  "cand1_rerun_counts_match_receipt": true,
+  "cand3_rerun": false,
+  "independent_python": "k=56, ranks 861/861, odd column weights, sheet-shift automorphism spot check, nontrivial weight-64 Z logical (d <= 64) for cand1 and cand3",
+  "own_planted_controls": {
+   "honest": "3/3 Branch A plants found exactly (w=(7,9) max-phase 108 boundary, (4,12), (1,15))",
+   "mutant_NA756": "misses the (7,9) boundary plant as it should",
+   "branch_B_plant": "not runnable: the equivariant RA modification collapses the Branch B cokernel filter rank to 21 (<56 required); Branch B covered by Cobalt's genuine weight-14 (6,8) stabilizer control (rerun, PASS) and code review"
+  }
+ },
+ "odd_center_2bga": {
+  "checked_hit": "A5xZ15 [[1800,58]] SA=[0,185,853,858] SB=[0,272,756,837]: CSS ok, k=58 recomputed, center order 15, 0 central involutions",
+  "label": "UPPER_BOUND only",
+  "note": "deep600 tightened bounds for the k=48/k=40 rows are not in the shipped JSONs (they list <=292/<=294); README uses shipped values"
+ },
+ "mcnemar": {
+  "selftest_B_eq_BO": true,
+  "npz_B_eq_BO": true,
+  "npz_input_unchanged": true,
+  "max_rel_err_vs_scipy": 3.3e-12,
+  "discordant_counts_match_independent": true
+ },
+ "peel_open32": {
+  "status": "pre-silicon source only",
+  "nvcc_13_5_sm86": "0 spill, LDL=0 STL=0 IDIV=0 UDIV=0, 15 x 8-byte params, 26232 B smem, 56 regs"
+ },
+ "radar": {
+  "B_eq_BO": true,
+  "replay_equals_shipped_json": true,
+  "nature": "heuristic planning tool"
+ }
+}

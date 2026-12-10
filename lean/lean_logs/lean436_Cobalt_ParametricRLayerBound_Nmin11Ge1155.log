@@ -1,0 +1,28 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=verify_carbon/Cobalt_ParametricRLayerBound_Nmin11Ge1155.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-10T07:57:13-08:00
+print_axioms_in_file=yes
+'cobalt_parametric_R_layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n11_ge_1155' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n12_ge_2288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n13_ge_4534' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n15_ge_17873' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n20_ge_560136' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_n24_ge_8866929' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M54_r2_fails_at_m5_n6_N60' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=15
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=caseB_layer_le_caseA_shifted checkUniqueN60 checkUniqueN60_true cobalt_caseA_U_nonE_hit_le cobalt_caseB_U_nonE_hit_le cobalt_n11_ge_1155 cobalt_n12_ge_2288 cobalt_n13_ge_4534 cobalt_n15_ge_17873 cobalt_n20_ge_560136 cobalt_n24_ge_8866929 cobalt_parametric_R_layer_bound cumLayerSet cumLayerSet_card_le hit_snd_injOn hit_step_universal inal_doubles_lemma inal_subset_sum_injective layerSet layerSet_card_le multiset_sum_replicate_props mutant_M54_r2_fails_at_m5_n6_N60 sitjar_lem_G2 succ_mul_choose_succ sum_powerset_card_sdiff_sub_one sum_range_triangular unique_n60_counts ValidFonSet validFonSet_no_relation validFonSet_translate zmod_double_fiber_card_le_two zmod_no_disjoint_order2_pairs zmod_unique_order_two 
+export_decls_requested=33
+olean_rc=0 export_rc=0 export_bytes=42273856
+nanoda_checked_decls=8086
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-10T07:57:48-08:00

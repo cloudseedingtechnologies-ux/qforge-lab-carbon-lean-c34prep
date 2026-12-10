@@ -1,0 +1,26 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=verify_carbon/Cobalt_Z127CircularMaxGapOrbitReduction.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-10T07:57:13-08:00
+print_axioms_in_file=yes
+'circular_max_gap_orbit_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'z127_sheet_shift_orbit_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'z127_branchA_w7_max_phase_108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'z127_branchB_w8_max_phase_111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'z127_w16_asymmetric_7_8_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M55_z127_k7_bound_108_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=4
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=checkS7EveryShiftHits108 checkS7EveryShiftHits108_true circular_max_gap_orbit_shift mutant_M55_z127_k7_bound_108_sharp z127_branchA_w7_max_phase_108 z127_branchB_w8_max_phase_111 z127_sheet_shift_orbit_reduction z127_w16_asymmetric_7_8_cover 
+export_decls_requested=8
+olean_rc=0 export_rc=0 export_bytes=23057942
+nanoda_checked_decls=5392
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-10T07:57:25-08:00
