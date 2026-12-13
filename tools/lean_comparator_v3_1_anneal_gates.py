@@ -58,7 +58,7 @@ FORBIDDEN_LEAN_PATTERNS: Tuple[Tuple[re.Pattern[str], str], ...] = (
      "Compiler/runtime override or initializer attribute (`@[...]` or `attribute [...]`) is forbidden."),
     (re.compile(r"\b(?:unsafe|partial)\s+(?:def|theorem|lemma|instance|opaque|inductive|structure|abbrev|class|mutual|axiom)\b"),
      "`unsafe` or `partial` declarations are forbidden."),
-    (re.compile(r"(?m)^\s*(?:private\s+|protected\s+)?opaque\s+"),
+    (re.compile(r"(?:^|[\s)\]};])(?:(?:private|protected|noncomputable)\s+)*opaque\b"),
      "`opaque` declarations are forbidden in Tier-1 proof modules."),
     (re.compile(r"\b(?:elab|elab_rules|macro|macro_rules|syntax|declare_syntax_cat|notation|local\s+notation|infix[lr]?|prefix|postfix)\b"),
      "Custom syntax/notation/elaborators are forbidden (prevents statement spoofing)."),
@@ -77,11 +77,11 @@ FORBIDDEN_LEAN_PATTERNS: Tuple[Tuple[re.Pattern[str], str], ...] = (
 )
 
 SET_OPTION_RE = re.compile(r"\bset_option\s+([^\s]+)")
-AXIOM_DECL_RE = re.compile(r"(?m)^\s*(?:(?:private|protected|noncomputable)\s+)*axiom\s+([^\s:(]+)")
-OPEN_LINE_RE = re.compile(r"(?m)^\s*open\s+(?:scoped\s+)?([^\n]+)")
+AXIOM_DECL_RE = re.compile(r"(?:^|[\s)\]};])(?:(?:private|protected|noncomputable)\s+)*axiom\s+([^\s:(]+)")
+OPEN_LINE_RE = re.compile(r"(?:^|[\s)\]};])(?:open|export)\s+(?:scoped\s+)?([^\n;]+)")
 SCOPE_DIRECTIVE_RE = re.compile(r"(?m)^\s*(?:variable|universe|namespace|section|abbrev)\b")
 DECL_HEAD_RE = re.compile(
-    r"(?m)^\s*(?:(?:private|protected|noncomputable)\s+)*(theorem|def|lemma|abbrev|structure|inductive)\s+([^\s:(\[{]+)"
+    r"(?:^|[\s)\]};])(?:(?:private|protected|noncomputable)\s+)*(theorem|def|lemma|abbrev|structure|inductive)\s+([^\s:(\[{]+)"
 )
 
 
@@ -173,6 +173,7 @@ def extract_statement_origin_hashes(clean_src: str) -> Tuple[Dict[str, str], Dic
             raise RuntimeError(f"Duplicate declaration name `{name}` detected (shadowing/overwrite blocked).")
         pos = m.end()
         paren = brack = brace = 0
+        in_let_lhs = False
         end_pos = pos
         while end_pos < n:
             c = clean_src[end_pos]
@@ -189,9 +190,19 @@ def extract_statement_origin_hashes(clean_src: str) -> Tuple[Dict[str, str], Dic
             elif c == "}" and brace > 0:
                 brace -= 1
             elif paren == 0 and brack == 0 and brace == 0:
-                if clean_src[end_pos:end_pos + 2] == ":=":
+                if (
+                    clean_src[end_pos:end_pos + 3] == "let"
+                    and (end_pos == 0 or not (clean_src[end_pos - 1].isalnum() or clean_src[end_pos - 1] == "_"))
+                    and (end_pos + 3 >= n or not (clean_src[end_pos + 3].isalnum() or clean_src[end_pos + 3] == "_"))
+                ):
+                    in_let_lhs = True
+                elif clean_src[end_pos:end_pos + 2] == ":=":
+                    if in_let_lhs:
+                        in_let_lhs = False
+                        end_pos += 2
+                        continue
                     break
-                if clean_src[end_pos:end_pos + 5] == "where" and (
+                elif clean_src[end_pos:end_pos + 5] == "where" and (
                     end_pos == 0 or not clean_src[end_pos - 1].isalnum()
                 ) and (end_pos + 5 >= n or not clean_src[end_pos + 5].isalnum()):
                     break
@@ -244,15 +255,18 @@ def scan_lean_anneal_preflight_text(
 
     pins, headers = extract_statement_origin_hashes(clean)
 
-    # Substantive non-vacuity mutant check: must be `theorem mutant_*` AND its statement must assert a real refutation
-    # (`¬`, `False`, `≠`, `∃`, `Not`, `<`, `>`), rejecting vacuous `theorem mutant_M0 : True := trivial`!
+    # Substantive non-vacuity mutant check: must be `theorem mutant_*` AND its statement must assert a real refutation,
+    # strict inequality, or conjunctive existential counterexample, rejecting vacuous `True` AND trivial `∃ x, x = x`!
     mutants_found: List[str] = []
     for name, hdr in headers.items():
         if name.startswith("mutant_") and hdr.startswith("theorem "):
-            has_refutation = any(tok in hdr for tok in ("¬", "False", "≠", "∃", "Not", "→ False", "Exists"))
+            has_refutation = (
+                any(tok in hdr for tok in ("¬", "False", "≠", "Not", "→ False", "<", ">"))
+                or ((("∃" in hdr) or ("Exists" in hdr)) and ("∧" in hdr))
+            )
             if not has_refutation:
                 raise RuntimeError(
-                    f"[{label}] Vacuous mutant `{name}` lacks negation/refutation/witness in statement header!"
+                    f"[{label}] Vacuous mutant `{name}` lacks negation/refutation/strict-inequality in statement header!"
                 )
             mutants_found.append(name)
     if require_mutant and len(mutants_found) == 0:
@@ -369,6 +383,21 @@ def run_adversarial_selftest() -> Dict[str, str]:
         ("duplicate_name_shadowing",
          "import Mathlib\ntheorem clean_thm : 1 = 1 := rfl\ntheorem clean_thm : True := trivial\ntheorem mutant_M : ¬ False := id\n",
          False),
+        ("attr_prefixed_axiom",
+         "import Mathlib\n@[simp] axiom evil : False\ntheorem mutant_M : ¬ False := id\n",
+         False),
+        ("same_line_section_axiom",
+         "import Mathlib\nsection S axiom evil : False end S\ntheorem mutant_M : ¬ False := id\n",
+         False),
+        ("noncomputable_opaque",
+         "import Mathlib\nnoncomputable opaque bad : False\ntheorem mutant_M : ¬ False := id\n",
+         False),
+        ("export_lean_ns",
+         "import Mathlib\nexport Lean (Name)\ntheorem mutant_M : ¬ False := id\n",
+         False),
+        ("vacuous_refl_exists_mutant",
+         "import Mathlib\ntheorem t : 1 = 1 := rfl\ntheorem mutant_M0 : ∃ x : Nat, x = x := ⟨0, rfl⟩\n",
+         False),
     ]
     for tag, src, allow_mega in spoofs:
         caught = False
@@ -407,7 +436,25 @@ def run_adversarial_selftest() -> Dict[str, str]:
     return results
 
 
-def audit_directory(vc_dir: Path, out_json: Path, write_yaml_dir: Optional[Path] = None) -> Dict[str, object]:
+def load_existing_yaml_pins(yaml_path: Path) -> Optional[Dict[str, str]]:
+    if not yaml_path.is_file():
+        return None
+    for line in yaml_path.read_text(encoding="utf-8").splitlines():
+        s = line.strip()
+        if s.startswith("statement_pins:"):
+            raw_json = s[len("statement_pins:"):].strip()
+            parsed = json.loads(raw_json)
+            if isinstance(parsed, dict):
+                return {str(k): str(v) for k, v in parsed.items()}
+    return None
+
+
+def audit_directory(
+    vc_dir: Path,
+    out_json: Path,
+    write_yaml_dir: Optional[Path] = None,
+    verify_pins: bool = False,
+) -> Dict[str, object]:
     selftest = run_adversarial_selftest()
     lean_files = sorted(list(vc_dir.glob("Carbon_*.lean")) + list(vc_dir.glob("Cobalt_*.lean")))
     yaml_root = out_json.parent if write_yaml_dir is None else write_yaml_dir
@@ -415,9 +462,16 @@ def audit_directory(vc_dir: Path, out_json: Path, write_yaml_dir: Optional[Path]
     rows: List[Dict[str, object]] = []
     verified_nanoda_count = 0
     total_taint = 0
+    pins_verified_count = 0
     for lf in lean_files:
         raw = lf.read_text(encoding="utf-8")
-        ax, mut, pins = scan_lean_anneal_preflight_text(raw, lf.name, allow_megatheorems=False, require_mutant=True)
+        yaml_path = yaml_root / f"{lf.stem}.formalization.yaml"
+        exp_pins = load_existing_yaml_pins(yaml_path) if verify_pins else None
+        if exp_pins is not None:
+            pins_verified_count += 1
+        ax, mut, pins = scan_lean_anneal_preflight_text(
+            raw, lf.name, allow_megatheorems=False, require_mutant=True, expected_pins=exp_pins
+        )
         h = hashlib.sha256(lf.read_bytes()).hexdigest()
         dk = verify_dual_kernel_nanoda_log(vc_dir, lf)
         taint_flags: List[str] = []
@@ -428,9 +482,8 @@ def audit_directory(vc_dir: Path, out_json: Path, write_yaml_dir: Optional[Path]
         taint_bits = len(taint_flags)
         total_taint += taint_bits
 
-        yaml_path = yaml_root / f"{lf.stem}.formalization.yaml"
         yaml_lines = [
-            "# Auto-generated by QForge lean_comparator_v3_1_anneal_gates.py v3.2 (Post-Boundary-Audit Receipt v3)",
+            "# Auto-generated by QForge lean_comparator_v3_1_anneal_gates.py v3.3 (Post-Boundary-Audit Receipt v3.3)",
             f"file: {json.dumps(lf.name)}",
             f"sha256: {json.dumps(h)}",
             'toolchain: "leanprover/lean4:v4.36.0"',
@@ -438,7 +491,7 @@ def audit_directory(vc_dir: Path, out_json: Path, write_yaml_dir: Optional[Path]
             f"dual_kernel_log: {json.dumps(dk['log_rel'])}",
             f"dual_kernel_log_sha256: {json.dumps(dk['log_sha256'])}",
             f"nanoda_checked_decls: {dk['nanoda_checked_decls']}",
-            "anneal_spec_preflight_v3_2: true",
+            "anneal_spec_preflight_v3_3: true",
             f"taint_bits: {taint_bits}",
             f"taint_flags: {json.dumps(taint_flags)}",
             "clay_proof: 0",
@@ -462,31 +515,34 @@ def audit_directory(vc_dir: Path, out_json: Path, write_yaml_dir: Optional[Path]
             "yaml": yaml_path.name,
         })
     report: Dict[str, object] = {
-        "schema": "QForge_Comparator_v3.2_Anneal_PostBoundaryAudit_Receipt_v3",
+        "schema": "QForge_Comparator_v3.3_Anneal_PostBoundaryAudit_Receipt_v3",
         "QPU": QPU,
         "clay_proof": CLAY_PROOF,
         "selftest_checks": len(selftest),
         "selftest": selftest,
+        "verify_pins_enabled": verify_pins,
+        "pins_verified_count": pins_verified_count,
         "count": len(rows),
         "verified_nanoda_logs": verified_nanoda_count,
         "total_taint_bits": total_taint,
         "files": rows,
     }
-    out_json.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    out_json.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     return report
 
 
 if __name__ == "__main__":
     import argparse
-    default_vc = Path("/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon")
-    ap = argparse.ArgumentParser(description="QForge Comparator v3.2 Anneal-Hardened Dual-Kernel Lean Audit")
-    ap.add_argument("--vc-dir", type=Path, default=default_vc)
-    ap.add_argument("--out-json", type=Path, default=None)
+    default_vc = Path(__import__("os").environ.get("QFORGE_VERIFY_CARBON", "lean"))
+    ap = argparse.ArgumentParser(description="QForge Comparator v3.3 Anneal-Hardened Dual-Kernel Lean Audit")
+    ap.add_argument("--vc-dir", "--dir", dest="vc_dir", type=Path, default=default_vc)
+    ap.add_argument("--out-json", "--out", dest="out_json", type=Path, default=None)
     ap.add_argument("--write-yaml-dir", type=Path, default=None)
+    ap.add_argument("--verify-pins", action="store_true", help="Verify existing .formalization.yaml statement_pins")
     args = ap.parse_args()
     out_json = args.out_json if args.out_json is not None else (args.vc_dir / "lean_comparator_v3_1_anneal_audit.json")
-    rep = audit_directory(args.vc_dir, out_json, write_yaml_dir=args.write_yaml_dir)
+    rep = audit_directory(args.vc_dir, out_json, write_yaml_dir=args.write_yaml_dir, verify_pins=args.verify_pins)
     print(
-        f"COMPARATOR_V3_2_ANNEAL_PASS count={rep['count']} nanoda_logs={rep['verified_nanoda_logs']} "
-        f"selftest={rep['selftest_checks']} taint_bits={rep['total_taint_bits']}"
+        f"COMPARATOR_V3_3_ANNEAL_PASS count={rep['count']} nanoda_logs={rep['verified_nanoda_logs']} "
+        f"selftest={rep['selftest_checks']} pins_verified={rep['pins_verified_count']} taint_bits={rep['total_taint_bits']}"
     )

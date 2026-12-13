@@ -1,0 +1,26 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave58_HighRateSL2F8Tiling_And_Gauged1RSB.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-12T12:53:04-08:00
+print_axioms_in_file=yes
+'high_rate_tile_compression_antitone' depends on axioms: [propext, Quot.sound]
+'high_rate_total_qubit_compression' depends on axioms: [propext, Quot.sound]
+'rsa2048_sl2f8_k58_sub200k_host_plus_src' does not depend on any axioms
+'deformed_witness_exact_bayes_split_no_poisoning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'all_windows_rescued_global_syndrome_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M78_naive_broadcast_poisons_and_k58_halves_tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=2
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=all_windows_rescued_global_syndrome_zero deformed_witness_exact_bayes_split_no_poisoning high_rate_tile_compression_antitone high_rate_total_qubit_compression mutant_M78_naive_broadcast_poisons_and_k58_halves_tiles rsa2048_sl2f8_k58_sub200k_host_plus_src syn_stays_zero_after_owner tileCount 
+export_decls_requested=8
+olean_rc=0 export_rc=0 export_bytes=49515129
+nanoda_checked_decls=11684
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-12T12:53:12-08:00

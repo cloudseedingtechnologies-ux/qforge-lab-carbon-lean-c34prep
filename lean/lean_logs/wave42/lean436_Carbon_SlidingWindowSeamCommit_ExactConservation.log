@@ -1,0 +1,24 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_SlidingWindowSeamCommit_ExactConservation.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-11T20:44:23-08:00
+print_axioms_in_file=yes
+'variable_stride_rmin_partition_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gap_guarded_positive_stride_no_terhal_backlog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sliding_window_seam_xor_and_obs_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M62_unpartitioned_seam_fault_cancels_observable' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=2
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=commitSlice exists_interval_of_lt gap_guarded_positive_stride_no_terhal_backlog mutant_M62_unpartitioned_seam_fault_cancels_observable sliding_window_seam_xor_and_obs_conservation streamObsStep streamObsStep_eq streamSynStep streamSynStep_eq sum_range_apply variable_stride_rmin_partition_unique zmod2_add_self zmod2_vec_eq_of_add_eq_zero 
+export_decls_requested=13
+olean_rc=0 export_rc=0 export_bytes=23186535
+nanoda_checked_decls=5709
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-11T20:44:30-08:00

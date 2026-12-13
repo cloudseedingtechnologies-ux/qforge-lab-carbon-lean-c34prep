@@ -1,0 +1,42 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave45_SubfiberAndDelsarteBounds.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-11T22:45:11-08:00
+print_axioms_in_file=yes
+'mod_d_subfiber_r_layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'subfiber_n13_ge_4537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'even_n13_ge_4538' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mod3_n13_ge_4539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mod4_n13_ge_4540' depends on axioms: [propext, Classical.choice, Quot.sound]
+'parity_split_n14_ge_9001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mod3_split_n15_ge_17908' depends on axioms: [propext, Classical.choice, Quot.sound]
+'subfiber_n17_ge_70849' depends on axioms: [propext, Classical.choice, Quot.sound]
+'even_n17_ge_70852' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mod3_n17_ge_70854' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mod4_mod3_split_n18_ge_141094' depends on axioms: [propext, Classical.choice, Quot.sound]
+'quantum_delsarte_shadow_dual_lp_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'quantum_delsarte_int_cert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_quantum_code_3_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_quantum_code_5_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_quantum_code_7_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_quantum_code_9_2_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_quantum_code_10_1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_quantum_code_13_3_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M65_par2_admits_17907_and_unshadowed_delsarte_admits_7_2_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=116
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=advState65 B1_finset_val_sum_65 B1_multiset_sub_sum_65 B1_translate_zero_65 B2_powerset_inj_65 B3_unique_nonzero_order2_65 B4_hit_step_universal_65 B4_no_2b_eq_subset_sum_65 B5_subfiber_filter_cap_65 B6_exists_involution_free_shift_ge3_65 B6_sitjar_s_cap_65 B7_powerset_sdiff_sub_one_sum_65 B8_unsplit_subfiber_bound_65 cert_q10_1_5 cert_q13_3_5 cert_q3_1_2 cert_q5_2_3 cert_q7_2_3 cert_q9_2_4 checkAllMod4_of_slices checkAllModDSplitsKilled65 check_n13_d2_q2268 check_n13_d3_q1512 check_n13_d4_q1134 check_n13_d4_s0 check_n13_d4_s1 check_n13_d4_s2 check_n13_d4_s3 check_n13_d4_s4 check_n13_d4_s5_12 check_n14_d2_q4500 check_n15_d2_q8953 check_n15_d3_q5969 check_n17_d2_q35425 check_n17_d3_q23617 check_n18_d3_q47031 check_n18_d4_q35273 check_n18_d4_s0_a check_n18_d4_s0_b check_n18_d4_s10_17 check_n18_d4_s1_a check_n18_d4_s1_b check_n18_d4_s2_a check_n18_d4_s2_b check_n18_d4_s3 check_n18_d4_s4 check_n18_d4_s5 check_n18_d4_s6 check_n18_d4_s7 check_n18_d4_s8 check_n18_d4_s9 checkQuantumDelsarteIntCert65 checkTuplesGo65 checkTuplesGo65_of_all_steps checkTuplesLoop65 checkTuplesLoop65_sound decAt65 decAt_incAt_ne_65 decAt_incAt_self_65 evalResDP65 evalResDP65_incAt evalResDPFrom65 evalResDPFrom65_incAt evalResDPFrom65_step_comm even_n13_ge_4538 even_n14_ge_9002 even_n15_ge_17908_65 even_n17_ge_70852 getD_map_range_65 getD_replicate_65 incAt65 initResDP65 iterAdvState65 iterAdvState65_spec iterStepResDP65 iterStepResDP65_step_comm krawtchouk4_65 list_sum_map_range_65 M0_subMod_cast_65 M0_subMod_comm_65 M0_subMod_lt_65 M0_zmod_natCast_eq_iff_65 M1_parD_ev_65 M2_univ_fiber_card_65 M3_matches_empty_65 M4_matches_insert_65 M5_matches_evalResDP_65 M5_matches_union_class_65 MatchesFinset65 mod3_n13_ge_4539 mod3_n15_ge_17910 mod3_n17_ge_70854 mod3_n18_ge_141096 mod3_split_n15_ge_17908 mod4_mod3_split_n18_ge_141094 mod4_n13_ge_4540 mod4_n18_ge_141096 modD_checker_sound_65 modDFiberKills65 mod_d_subfiber_r_layer_bound mutant_M65_par2_admits_17907_and_unshadowed_delsarte_admits_7_2_3 no_quantum_code_10_1_5 no_quantum_code_13_3_5 no_quantum_code_3_1_2 no_quantum_code_5_2_3 no_quantum_code_7_2_3 no_quantum_code_9_2_4 parD65 parity_split_n14_ge_9001 quantum_delsarte_int_cert_sound QuantumDelsartePrimal65 quantum_delsarte_shadow_dual_lp_soundness quantumDualCoeff65 quantumDualCoeffInt65 sliceMod4_65 sliceMod4_of_k1 sliceMod4Pair_65 StateInv65 stateInv_adv_65 stateInv_init_65 stepResDP65 stepResDP65_comm subfiber_n13_ge_4537 subfiber_n17_ge_70849 subMod65 translateZeroEmb65 tupleKilled65 ValidFonSet65 witness723_65 
+export_decls_requested=129
+olean_rc=0 export_rc=0 export_bytes=129695272
+nanoda_checked_decls=20926
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-11T22:49:38-08:00

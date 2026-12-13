@@ -1,0 +1,24 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave48_DynamicBinnedWindow_Conservation.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-11T22:23:37-08:00
+print_axioms_in_file=yes
+'binned_async_rmin_partition_unique' depends on axioms: [propext, Quot.sound]
+'binned_stream_exact_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'binned_variable_stride_c12_accounting_and_termination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M68_desynced_cursor_bin_drops_round1_fault' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=3
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=asyncR0_48 binned_async_rmin_partition_unique binnedCommitSlice48 binnedCommitSlice48_eq_zero_of_inactive binnedObsStep48 binnedObsStep48_eq binned_stream_exact_conservation binnedSynStep48 binnedSynStep48_eq binned_variable_stride_c12_accounting_and_termination buggyActive48 exists_async_epoch_of_lt monotone_le_of_step mutant_M68_desynced_cursor_bin_drops_round1_fault sum_range_apply_48 telescoping_nat_sum zmod2_add_self_48 zmod2_vec_eq_of_add_zero_48 
+export_decls_requested=18
+olean_rc=0 export_rc=0 export_bytes=26717870
+nanoda_checked_decls=6489
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-11T22:23:45-08:00

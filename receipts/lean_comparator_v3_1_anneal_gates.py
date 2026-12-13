@@ -477,7 +477,7 @@ def audit_directory(vc_dir: Path, out_json: Path, write_yaml_dir: Optional[Path]
 
 
 if __name__ == "__main__":
-    vc = Path("/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon")
+    vc = Path("<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon")
     rep = audit_directory(vc, vc / "lean_comparator_v3_1_anneal_audit.json")
     print(
         f"COMPARATOR_V3_2_ANNEAL_PASS count={rep['count']} nanoda_logs={rep['verified_nanoda_logs']} "

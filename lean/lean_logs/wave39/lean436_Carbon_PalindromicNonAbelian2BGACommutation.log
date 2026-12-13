@@ -1,0 +1,24 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_PalindromicNonAbelian2BGACommutation.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-10T22:17:34-08:00
+print_axioms_in_file=yes
+'palindromic_2bga_universal_safety_and_commutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_depth8_palindromic_2bga_valid_and_commuting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cobalt_depth8_PB_and_PC_valid_and_commuting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M58_nonpalindromic_collision_free_S3_odd_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=2
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=cnotAtTick cobalt_depth8_palindromic_2bga_valid_and_commuting cobalt_depth8_PB_and_PC_valid_and_commuting L1_revTick_injective L1_revTick_involutive L1_revTick_lt_iff L2_palindromic_schedule_valid L3_per_tick_degree_le_one L4_palindromic_left_eq_right_card leftXBeforeZSet mutant_M58_nonpalindromic_collision_free_S3_odd_crossings palindromic_2bga_universal_safety_and_commutation revTick rightXBeforeZSet SA_S3 T1_cobalt T1_PB T1_PC T2_cobalt T2_PB T2_PC totalXBeforeZCount ValidCollisionFreeSchedule 
+export_decls_requested=23
+olean_rc=0 export_rc=0 export_bytes=13367128
+nanoda_checked_decls=3326
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-10T22:17:41-08:00

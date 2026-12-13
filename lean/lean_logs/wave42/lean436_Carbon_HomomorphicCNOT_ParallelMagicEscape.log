@@ -1,0 +1,26 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_HomomorphicCNOT_ParallelMagicEscape.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-11T20:29:12-08:00
+print_axioms_in_file=yes
+'hcnot_x_forward_implies_z_backward_and_zero_spectator_crosstalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'hcnot_symplectic_rank_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'hcnot_disjoint_batch_host_col_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M61_unisolated_spectator_causes_crosstalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=2
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=hcnot_disjoint_batch_host_col_degree_le hcnot_symplectic_rank_conservation hcnot_x_forward_implies_z_backward_and_zero_spectator_crosstalk mutant_M61_unisolated_spectator_causes_crosstalk transpose_triple_zmod2 
+export_decls_requested=5
+olean_rc=0 export_rc=0 export_bytes=22021464
+nanoda_checked_decls=5415
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-11T20:29:19-08:00

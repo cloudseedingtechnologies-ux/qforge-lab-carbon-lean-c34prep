@@ -1,0 +1,27 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave59_GA102_PersistingL2_Int8Q43_And_CoopBarrier.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-12T13:50:10-08:00
+print_axioms_in_file=yes
+'q4_3_int8_quant_error_and_range_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ga102_true_6mib_and_4p125mib_persisting_l2_certified' does not depend on any axioms
+'coop_grid_barrier_epoch_exclusivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bmma_and_popc_mod2_eq_zmod2_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M79_w54_overflows_ga102_6mib_while_w56_fits_persisting_l2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=2
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=bmma_and_popc_mod2_eq_zmod2_dot coop_grid_barrier_epoch_exclusivity ga102PersistingL2Bytes ga102PhysicalL2Bytes ga102_true_6mib_and_4p125mib_persisting_l2_certified mutant_M79_w54_overflows_ga102_6mib_while_w56_fits_persisting_l2 q4_3_int8_quant_error_and_range_soundness zmod2_mul_eq_ite 
+export_decls_requested=8
+olean_rc=0 export_rc=0 export_bytes=33916845
+nanoda_checked_decls=8291
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-12T13:50:17-08:00

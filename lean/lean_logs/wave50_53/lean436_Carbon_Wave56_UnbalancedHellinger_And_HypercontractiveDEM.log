@@ -1,0 +1,24 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave56_UnbalancedHellinger_And_HypercontractiveDEM.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-12T10:53:36-08:00
+print_axioms_in_file=yes
+'hellinger_affinity_eq_two_sqrt_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'unbalanced_hellinger_bhattacharyya_and_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'hypercontractive_l2_box_projection_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M76_out_of_cone_spike_and_hellinger_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=2
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=boxProj56 boxProj56_coord_sq_le hellinger_affinity_eq_two_sqrt_prod H_Hel hypercontractive_l2_box_projection_soundness mutant_M76_out_of_cone_spike_and_hellinger_gap pNeg56 pPos56 unbalanced_hellinger_bhattacharyya_and_contraction 
+export_decls_requested=9
+olean_rc=0 export_rc=0 export_bytes=46730988
+nanoda_checked_decls=10933
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-12T10:53:45-08:00

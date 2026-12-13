@@ -1,0 +1,26 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_ParitySplitSubfiber_Nmin11Ge1159.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-11T20:41:56-08:00
+print_axioms_in_file=yes
+'parity_split_subfiber_r_layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'even_n11_ge_1160' depends on axioms: [propext, Classical.choice, Quot.sound]
+'parity_split_n11_ge_1159' depends on axioms: [propext, Classical.choice, Quot.sound]
+'even_n15_ge_17908' depends on axioms: [propext, Classical.choice, Quot.sound]
+'parity_split_n15_ge_17907' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M64_unsplit_g2_admits_1158_while_odd_fiber_kills_579' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=4
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=allPairsPar B1_finset_val_sum B1_multiset_sub_sum B1_translate_zero B2_powerset_inj B3_unique_nonzero_order2 B4_hit_step_universal B4_no_2b_eq_subset_sum B5_subfiber_filter_cap B6_exists_involution_free_shift_ge3 B6_sitjar_s_cap B7_powerset_sdiff_sub_one_sum B8_unsplit_subfiber_bound bonusPar checkAllParitySplitsKilled check_n11_q579_killed check_n15_q8953_killed even_n11_ge_1160 even_n15_ge_17908 fiberKills mutant_M64_unsplit_g2_admits_1158_while_odd_fiber_kills_579 P0_zmod2_natCast_eq_iff P1_par2_ev P2_univ_fiber_card P3_powerset_parity_weighted_sum P4_check_killed_sound par2 parBinomSum parity_split_n11_ge_1159 parity_split_n15_ge_17907 parity_split_subfiber_r_layer_bound pltRPar sCardPar sdiffSub1Par translateZeroEmb64 ValidFonSet64 
+export_decls_requested=36
+olean_rc=0 export_rc=0 export_bytes=40323630
+nanoda_checked_decls=8251
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-11T20:42:07-08:00

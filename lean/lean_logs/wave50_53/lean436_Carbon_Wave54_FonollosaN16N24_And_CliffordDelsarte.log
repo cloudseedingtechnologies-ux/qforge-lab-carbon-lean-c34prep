@@ -1,0 +1,30 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave54_FonollosaN16N24_And_CliffordDelsarte.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-12T10:53:36-08:00
+print_axioms_in_file=yes
+'mod5_kills_n16_35615' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mod3_n16_ge_35619' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fonollosa_n16_ge_35617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'even_n24_ge_8870514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fonollosa_n24_ge_8870513' depends on axioms: [propext, Classical.choice, Quot.sound]
+'clifford_delsarte_dual_lp_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'clifford_delsarte_int_cert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'clifford_cl12_krawtchouk_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_clifford_cl12_code_K3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M74_35617_and_clifford_K2_survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=59
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=advState54 B1_addEquiv_preserves_valid_54 B1_finset_val_sum_54 B1_multiset_sub_sum_54 B1_translate_zero_54 B2_powerset_inj_54 B3_unique_nonzero_order2_54 B4_hit_step_universal_54 B4_no_2b_eq_subset_sum_54 B5_subfiber_filter_cap_54 B6_exists_involution_free_shift_ge3_54 B6_sitjar_s_cap_54 B7_powerset_sdiff_sub_one_sum_54 B8_unsplit_subfiber_bound_54 cert_clifford_cl12_n6_d3_K3 checkAllMod2_54 checkAllMod2_sound_54 checkAllMod3_54 checkAllMod3_sound_54 checkCliffordDelsarteIntCert54 check_n16_d3_q11872 check_n16_d5_k0_0_a check_n16_d5_k0_0_b check_n16_d5_k0_1_a check_n16_d5_k0_1_b check_n16_d5_k0_2_a check_n16_d5_k0_2_b check_n16_d5_k0_3 check_n16_d5_k0_4 check_n16_d5_k0_5 check_n16_d5_k0_6 check_n16_d5_k0_7 check_n16_d5_k0_8_15 check_n16_d5_q7123_all check_n24_d2_q4435256 checkTuplesGoBound54 checkTuplesGoBound54_sound clifford_cl12_krawtchouk_orthogonality clifford_delsarte_dual_lp_soundness clifford_delsarte_int_cert_sound CliffordDelsartePrimal54 cliffordDualCoeff54 cliffordDualCoeffInt54 cliffordKrawtchouk54 cliffordLambda54 decAt54 decAt_incAt_ne_54 decAt_incAt_self_54 evalResDP54 evalResDP54_incAt evalResDPFrom54 evalResDPFrom54_incAt evalResDPFrom54_step_comm even_n24_ge_8870514 exists_symm_mod5_35615 FiberBound54 fonollosa_n16_ge_35617 fonollosa_n24_ge_8870513 getD_map_range_54 getD_replicate_54 incAt54 initResDP54 iterAdvState54 iterAdvState54_spec iterStepResDP54 iterStepResDP54_step_comm list_sum_map_range_54 M0_subMod_cast_54 M0_subMod_comm_54 M0_subMod_lt_54 M0_zmod_natCast_eq_iff_54 M1_parD_ev_54 M2_univ_fiber_card_54 M3_matches_empty_54 M4_matches_insert_54 M5_matches_evalResDP_54 M5_matches_union_class_54 MatchesFinset54 mod3_n16_ge_35619 mod5_kills_n16_35615 modDFiberKills54 mod_d_subfiber_r_layer_bound_54 mod_d_subfiber_r_layer_bound_zero_54 mul2Equiv35615 mul2Equiv35615_parD_card mutant_M74_35617_and_clifford_K2_survive no_clifford_cl12_code_K3 parD54 sliceMod5_54 sliceMod5Pair_54 sliceMod5Pair_sound_54 StateInv54 stateInv_adv_54 stateInv_init_54 stepResDP54 stepResDP54_comm subMod54 translateZeroEmb54 tupleKilled54 tupleKilled_refutes_fiberBound_54 ValidFonSet54 
+export_decls_requested=101
+olean_rc=0 export_rc=0 export_bytes=130963999
+nanoda_checked_decls=20964
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-12T10:55:58-08:00

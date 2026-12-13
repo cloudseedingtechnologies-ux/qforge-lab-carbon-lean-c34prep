@@ -1,0 +1,30 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave46_Coset2BGA_AutQuotient.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-11T22:18:59-08:00
+print_axioms_in_file=yes
+'commuting_perm_2bga_css_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'left_coset_2bga_css_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'right_coset_2bga_css_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'css_automorphism_preserves_weight_and_logicals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'orbit_representative_distance_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'coset_2bga_aut_orbit_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'joint_aut_zm_prod_h_2bga_css_automorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M66_nonnormal_action_and_noninvariant_aut_break_coset2bga' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=3
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=actCodeword46 actCodeword46_weight bgaHX46 bgaHX46_mul_bgaHZ46_transpose bgaHZ46 commuting_perm_2bga_css_orthogonality coset_2bga_aut_orbit_reduction cosetAutPerm46 css_automorphism_preserves_weight_and_logicals hammingWt46 H_S3_46 isNontrivialXLogical46 joint_aut_zm_prod_h_2bga_css_automorphism left_coset_2bga_css_orthogonality leftCosetLeftMap leftCosetLeftPerm leftCoset_left_right_comm leftCosetRightMap leftCosetRightPerm mulVec_perm_invariant_46 mutant_M66_nonnormal_action_and_noninvariant_aut_break_coset2bga normalizes_inv_46 NormalizesSubgroup46 orbit_representative_distance_reduction perm_apply_inv_46 perm_inv_apply_46 permMat46 permMat46_conj permMat46_mul regLeftPerm46 regRightPerm46 right_coset_2bga_css_orthogonality rightCosetLeftPerm rightCosetRightPerm rightCosetSetoid46 RightCosetSpace46 sumPermMat46 sumPermMat46_conj_invariance superAutPerm46 transpose_mulVec_perm_invariant_46 zmod2_add_self_46 zmodUnitAut46 
+export_decls_requested=42
+olean_rc=0 export_rc=0 export_bytes=27438237
+nanoda_checked_decls=6619
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-11T22:19:07-08:00

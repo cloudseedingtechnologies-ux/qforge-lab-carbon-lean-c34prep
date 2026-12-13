@@ -1,0 +1,25 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave47_GaugedSurgery_ConstantFanoutEscape.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-11T22:21:46-08:00
+print_axioms_in_file=yes
+'gauged_surgery_css_teleportation_and_zero_crosstalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bare_hcnot_fanout_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'chain_gauged_bridge_constant_fanout_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'parallel_m_lane_gauged_degree_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M67_bare_fanout_wall_and_broken_bridge_gauge_leak' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=3
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=allOnesRow47 bare_hcnot_fanout_lower_bound blockCol3 blockCol3_mul_blockCol3_transpose_eq_zero blockCol3_mul_transpose_eq_zero blockRow3 blockRow3_mul_transpose chainCH47 chainCS47 chain_gauged_bridge_constant_fanout_exact chainJX47 gauged_surgery_css_teleportation_and_zero_crosstalk matColDeg47 matRowDeg47 mul_blockCol3_transpose_eq_zero mul_blockRow3 mutant_M67_bare_fanout_wall_and_broken_bridge_gauge_leak parallel_m_lane_gauged_degree_preserved 
+export_decls_requested=18
+olean_rc=0 export_rc=0 export_bytes=25250940
+nanoda_checked_decls=5960
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-11T22:21:54-08:00

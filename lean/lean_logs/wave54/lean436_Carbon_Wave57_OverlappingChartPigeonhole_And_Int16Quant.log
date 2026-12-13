@@ -1,0 +1,25 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_Wave57_OverlappingChartPigeonhole_And_Int16Quant.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-12T11:55:29-08:00
+print_axioms_in_file=yes
+'overlapping_chart_load_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'overlapping_chart_pigeonhole_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'overlapping_chart_pigeonhole_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'q8_7_int16_clamped_quant_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M77_disjoint_charts_miss_and_overlap_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=2
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=clampQ57 disjointChart57 mutant_M77_disjoint_charts_miss_and_overlap_radius overlapping_chart_load_sum_le overlapping_chart_pigeonhole_completeness overlapping_chart_pigeonhole_radius q8_7_int16_clamped_quant_soundness 
+export_decls_requested=7
+olean_rc=0 export_rc=0 export_bytes=42171501
+nanoda_checked_decls=9583
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-12T11:55:36-08:00

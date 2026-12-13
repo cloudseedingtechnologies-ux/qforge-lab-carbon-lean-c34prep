@@ -1,0 +1,28 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<QFORGE_LAB_ROOT>/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_SingletonConservation_Nmin11Ge1157_And_2OverN.lean
+elan_home=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<QFORGE_LAB_ROOT>/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-10T16:22:43-08:00
+print_axioms_in_file=yes
+'singleton_conservation_r_layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'singleton_conservation_n11_ge_1157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'singleton_conservation_n12_ge_2289' depends on axioms: [propext, Classical.choice, Quot.sound]
+'singleton_conservation_n13_ge_4536' depends on axioms: [propext, Classical.choice, Quot.sound]
+'singleton_conservation_n15_ge_17875' depends on axioms: [propext, Classical.choice, Quot.sound]
+'asymptotic_two_over_n_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M56_lhs_plus_two_refuted_by_n4_N12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M56b_involution_free_shift_fails_at_n2_N2' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=16
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=asymptotic_two_over_n_excess checkAllM4_12 L1_finset_val_sum L1_multiset_sub_sum L1_translate_zero L2_powerset_inj L3_unique_nonzero_order2 L4_12 L4_hit_step_universal L4_no_2b_eq_subset_sum L5_universal_fiber_cap L6_exists_involution_free_shift_ge3 L6_pointwise_r_layer_bound L6_sitjar_s_cap L7_powerset_sdiff_sub_one_sum L8_general_r_layer_bound L9_pascal_M6_bound mutant_M56b_involution_free_shift_fails_at_n2_N2 mutant_M56_lhs_plus_two_refuted_by_n4_N12 singleton_conservation_n11_ge_1157 singleton_conservation_n12_ge_2289 singleton_conservation_n13_ge_4536 singleton_conservation_n15_ge_17875 singleton_conservation_r_layer_bound translateZeroEmb ValidFonSet 
+export_decls_requested=26
+olean_rc=0 export_rc=0 export_bytes=52023675
+nanoda_checked_decls=10023
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-10T16:23:22-08:00
